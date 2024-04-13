@@ -6,6 +6,7 @@
 
 3. kria file ho naran "urls.py" iha app main nia laran no kria lista url no bolu views naran "index"
 
+
     from django.urls import path
     from main.views import index
 
@@ -13,6 +14,7 @@
         path('', index, name='home'),
         
     ]
+
 
 4. kria view naran "index" iha file views.py iha app main nia laran
     def index(request):
