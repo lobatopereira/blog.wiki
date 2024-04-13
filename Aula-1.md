@@ -24,7 +24,8 @@ hodi lansa projetu refere.
 
 
 
---------informasaun adisional--------
+Informasaun adisional:
+
 komandu hodi kria projetu foun:
     django-admin startproject <naran projetu>
 
