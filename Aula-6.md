@@ -1,5 +1,6 @@
 **# Relational Model**
-iha Aula ida ne'e, ita kria Model Categoria no Project nebe sei iha relasaun ho Model Portfolio.
+
+Iha Aula ida ne'e, ita kria Model Categoria no Project nebe sei iha relasaun ho Model Portfolio.
 
 #Model Categoria 
 class Categoria(models.Model):
