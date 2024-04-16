@@ -3,7 +3,8 @@ Konekta django project ba Database (Mysql no Postgresql)
     settings.py
     instalasaun library nebe apoio koneksaun no konfigurasaun database MySQL:
 
-        pip install mysqlclient
+        `pip install mysqlclient`
+
         DATABASES = {  
             'default': {  
                 'ENGINE': 'django.db.backends.mysql',  
@@ -20,7 +21,8 @@ Konekta django project ba Database (Mysql no Postgresql)
 
     instalasaun library nebe apoio koneksaun database PostreSQL:
 
-        pip install psycopg2
+        `pip install psycopg2`
+
         DATABASES = {
             'default': {
                'ENGINE': 'django.db.backends.postgresql',
